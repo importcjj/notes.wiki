@@ -1,5 +1,5 @@
 
-### 介绍
+#### 介绍
 
    首先，拿pip举个例子，pip是我们使用较多的python包管理工具。当我们安装pip之后，直接在终端中就可以使用pip这个命令。那你有没有想过这是如何实现的？
       
@@ -15,21 +15,21 @@
 	#!/usr/bin/python
 这样，我们就为这个脚本指定了一个固定的解释器(它的路径是/usr/bin/python)，可能有些时候你需要这样做。但是第一种更加灵活，尤其是在使用virtualenv创建的虚拟环境中，采用第二种写法的脚本将无法导入虚拟环境中安装的依赖包。
 
-### 拓展
+#### 拓展
 安装自己创建的python项目时，如何让安装工具自动在python目录的bin目录下创建自己的命令文件？在python2中，安装一个包，通常需要setup.py这个文件。大致写法如下：
 
 ```python
      from setuptools import setup
      setup(
-         name=‘project_name’,
-          version=‘0.1’,
+         name='project_name',
+          version='0.1',
           ...
           scripts=[‘xxx']
      )
 ```
 以上代码中scripts参数所表示的就是需要在python的bin目录下创建的命令文件在该项目中的路径。
 
-### 实践
+#### 实践
 环境: python2.7 + mac osx
 举个例子，我们现在有个project，目录如下
 
@@ -63,5 +63,5 @@ setup(
 
 接着安装, `python setup.py` install 或者 `pip install` . 这两种方式随便哪种都可以，安装完成后在终端中输入hello命令试试，有没有显示hello world？
 
-### 结尾
+#### 结尾
 由于hello文件其实是个py文件，所以你可以像写其他py文件一样，修改它，写入任何python代码。当然，说了这么多，提醒一点，并不是所有的python包都是通过上述方式来提供终端命令的，不过这是一种很普遍很简便的方式！
