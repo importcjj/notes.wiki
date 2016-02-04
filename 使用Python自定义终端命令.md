@@ -24,7 +24,7 @@
          name='project_name',
           version='0.1',
           ...
-          scripts=[‘xxx']
+          scripts=['xxx']
      )
 ```
 以上代码中scripts参数所表示的就是需要在python的bin目录下创建的命令文件在该项目中的路径。
